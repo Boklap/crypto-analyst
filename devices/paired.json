@@ -1,0 +1,81 @@
+{
+  "69cd2f358c5ea814e5199b97a3db2cd858b906a3436c7a0f6b83fef286d080ed": {
+    "deviceId": "69cd2f358c5ea814e5199b97a3db2cd858b906a3436c7a0f6b83fef286d080ed",
+    "publicKey": "YKEKGHnXo75duSWCiyfVg5Fpyg3K_eIhwIGwpbfQbBY",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read",
+      "operator.write",
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.read",
+      "operator.write",
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "Y0MLSOU0AqLAAEpKS2kms9A5_U8SJQil5ozHh9AiPuA",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1772423473726,
+        "rotatedAtMs": 1772427374727
+      }
+    },
+    "createdAtMs": 1772423473726,
+    "approvedAtMs": 1772427374727
+  },
+  "b44386c2f1080004f70749078d25353d700c2eb74d5fc8c8494d0750b683cb91": {
+    "deviceId": "b44386c2f1080004f70749078d25353d700c2eb74d5fc8c8494d0750b683cb91",
+    "publicKey": "XdDnqv3TSVbu-jPJ-R2yGGjON2PCO4ehvLFxiw-Jaz4",
+    "platform": "MacIntel",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "remoteIp": "192.168.65.1",
+    "tokens": {
+      "operator": {
+        "token": "e8YVqoMP-83RB1Z5e3r8mi905L5txtKlfhEqq6CSTV0",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1772427411646,
+        "lastUsedAtMs": 1772500606753
+      }
+    },
+    "createdAtMs": 1772427411646,
+    "approvedAtMs": 1772427411646
+  }
+}

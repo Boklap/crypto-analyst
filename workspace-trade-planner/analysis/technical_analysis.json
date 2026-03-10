@@ -1,0 +1,24 @@
+{
+  "currentPrice": 1.3803,
+  "valueAreaPairs": [
+    {
+      "vah": 1.476,
+      "val": 1.358
+    },
+    {
+      "vah": 1.4164,
+      "val": 1.3504
+    },
+    {
+      "vah": 1.388,
+      "val": 1.3705
+    },
+    {
+      "vah": 1.3885,
+      "val": 1.374
+    }
+  ],
+  "bias": "up",
+  "reason": "Price at 1.4024 broke above 5m VAH (1.388) and 1m VAH (1.3853), strong bullish breakout well above 4h VALs (1.358, 1.3504) - momentum continuation",
+  "confident": "8"
+}

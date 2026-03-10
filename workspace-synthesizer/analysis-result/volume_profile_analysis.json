@@ -1,0 +1,35 @@
+{
+  "currentPrice": 1.4024,
+  "valueAreaPairs": [
+    {
+      "vah": 1.476,
+      "val": 1.358,
+      "timeFrame": "4h"
+    },
+    {
+      "vah": 1.4154,
+      "val": 1.3504,
+      "timeFrame": "4h"
+    },
+    {
+      "vah": 1.3679,
+      "val": 1.3444,
+      "timeFrame": "5m"
+    },
+    {
+      "vah": 1.388,
+      "val": 1.3735,
+      "timeFrame": "5m"
+    },
+    {
+      "vah": 1.3853,
+      "val": 1.3783,
+      "timeFrame": "1m"
+    },
+    {
+      "vah": 1.3968,
+      "val": 1.3938,
+      "timeFrame": "1m"
+    }
+  ]
+}

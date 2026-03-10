@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "deviceId": "69cd2f358c5ea814e5199b97a3db2cd858b906a3436c7a0f6b83fef286d080ed",
+  "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAYKEKGHnXo75duSWCiyfVg5Fpyg3K/eIhwIGwpbfQbBY=\n-----END PUBLIC KEY-----\n",
+  "privateKeyPem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIK91bMR907TiZGxiBretteakrd1g0LAKZOR0cLDijcwm\n-----END PRIVATE KEY-----\n",
+  "createdAtMs": 1772422082803
+}

@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "XRPUSDT",
+    "timeframe": "5m",
+    "period": "2026-03-09T00:00:00Z to 2026-03-09T23:59:59Z",
+    "current_price": 1.3624,
+    "value_areas": [
+      {
+        "poc": 1.36465,
+        "val": 1.3444,
+        "vah": 1.3679,
+        "volume": 215570913.79,
+        "volume_pct": 96.27
+      }
+    ]
+  }
+}

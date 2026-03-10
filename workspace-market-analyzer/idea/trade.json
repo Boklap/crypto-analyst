@@ -1,0 +1,32 @@
+{
+  "currentPrice": 1.3803,
+  "valueAreaPairs": [
+    {
+      "vah": 1.476,
+      "val": 1.358
+    },
+    {
+      "vah": 1.4164,
+      "val": 1.3504
+    },
+    {
+      "vah": 1.388,
+      "val": 1.3705
+    },
+    {
+      "vah": 1.3885,
+      "val": 1.374
+    }
+  ],
+  "bias": "up",
+  "reason": "Price at 1.4024 broke above 5m VAH (1.388) and 1m VAH (1.3853), strong bullish breakout well above 4h VALs (1.358, 1.3504) - momentum continuation",
+  "confident": "8",
+  "entry": 1.38,
+  "sl": 1.374,
+  "tp1": 1.389,
+  "tp2": 1.402,
+  "entryTrigger": "Pullback to value area support after bullish breakout above 5m VAH (1.388) and 1m VAH (1.3853)",
+  "slReason": "Below 1m VAL support at 1.374, invalidates bullish structure",
+  "tp1Reason": "Near 5m VAH resistance at 1.3885, initial target for partial profit",
+  "tp2Reason": "Recent breakout high at 1.4024, momentum continuation target"
+}

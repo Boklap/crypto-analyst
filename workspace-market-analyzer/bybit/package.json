@@ -1,0 +1,28 @@
+{
+  "name": "market-analyzer",
+  "version": "1.0.0",
+  "description": "Cryptocurrency market analysis library",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "crypto",
+    "market-analysis",
+    "volume-profile",
+    "footprint"
+  ],
+  "author": "Marvino Fransisco",
+  "license": "MIT",
+  "dependencies": {
+    "ccxt": "^4.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}
